@@ -8,7 +8,7 @@
 
 An Ekiti-born mobility, logistics, tourism and travel-support platform, starting in Ekiti State, Nigeria.
 
-[Website (beta)](https://aerolink-website-beta.vercel.app) · [Email us](mailto:aerolinkekiti@gmail.com)
+[Website](https://aerolink-website-ivory.vercel.app) · [Email us](mailto:aerolinkekiti@gmail.com)
 
 </div>
 
